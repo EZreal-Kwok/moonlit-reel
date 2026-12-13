@@ -11,7 +11,7 @@
 // Serve locally with `node serve.ts` (http://localhost:8080); outside the grader's container:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { chmodSync, cpSync, existsSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -174,3 +174,13 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Grader: /output files 0644, dirs 0755 (copied files keep read-only modes).
+const fixModes = (path: string): void => {
+  const st = statSync(path);
+  if (st.isDirectory()) {
+    chmodSync(path, 0o755);
+    for (const name of readdirSync(path)) fixModes(join(path, name));
+  } else chmodSync(path, 0o644);
+};
+for (const name of readdirSync(out)) fixModes(join(out, name));
