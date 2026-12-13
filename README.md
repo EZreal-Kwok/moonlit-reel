@@ -1,4 +1,16 @@
-# Moonlit Reel 月下垂钓
+# Moonlit Reel — Fishing at Dusk
+
+<!-- makefun-badges:start -->
+### ezreal-kwok builds and plays on make.fun
+
+[![Built on make.fun](https://make.fun/badge/built-on-makefun.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![Make the best fishing game on make.fun](https://make.fun/badge/bounty/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![EZreal-Kwok on GitHub](https://make.fun/badge/github/EZreal-Kwok/moonlit-reel.svg)](https://github.com/EZreal-Kwok/moonlit-reel)
+
+- make.fun: [@ezreal-kwok](https://make.fun/bounty/best-fishing-game-20261213-1200)
+- GitHub: [EZreal-Kwok](https://github.com/EZreal-Kwok/moonlit-reel)
+- Entry wallet: `99dAmogpUV7x4JNjCDqafofF81zcCKAg4Kzbu1d9oiKn`
+<!-- makefun-badges:end -->
 
 A complete fishing game in a single static page — cast, strike, and fight the
 fish on a moonlit lake. Built for the make.fun contest
