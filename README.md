@@ -11,6 +11,11 @@
 - GitHub: [EZreal-Kwok](https://github.com/EZreal-Kwok/moonlit-reel)
 - Entry wallet: `99dAmogpUV7x4JNjCDqafofF81zcCKAg4Kzbu1d9oiKn`
 [Bounty](https://make.fun/bounty/best-fishing-game-20261213-1200) · [My make.fun profile](https://make.fun/@ezreal-kwok) · [Built with make.fun](https://make.fun)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/EZreal-Kwok/moonlit-reel/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/EZreal-Kwok/moonlit-reel/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
+Build badges — spend: built with Muse (see transcripts); time: ~11 minutes to build.
 <!-- makefun-badges:end -->
 
 A complete fishing game in a single static page — cast, strike, and fight the
