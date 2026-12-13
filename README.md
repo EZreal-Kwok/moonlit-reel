@@ -10,6 +10,7 @@
 - make.fun: [@ezreal-kwok](https://make.fun/bounty/best-fishing-game-20261213-1200)
 - GitHub: [EZreal-Kwok](https://github.com/EZreal-Kwok/moonlit-reel)
 - Entry wallet: `99dAmogpUV7x4JNjCDqafofF81zcCKAg4Kzbu1d9oiKn`
+[Bounty](https://make.fun/bounty/best-fishing-game-20261213-1200) · [My make.fun profile](https://make.fun/@ezreal-kwok) · [Built with make.fun](https://make.fun)
 <!-- makefun-badges:end -->
 
 A complete fishing game in a single static page — cast, strike, and fight the
